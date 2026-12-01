@@ -101,6 +101,7 @@ ohos_source_set("engine_source") {
       "drivers_interface_audio:libeffect_proxy_1.0",
 
       "c_utils:utils",
+      "bounds_checking_function:libsec_shared",
       "drivers_interface_intelligent_voice:libintell_voice_engine_proxy_1.0",
       "drivers_interface_intelligent_voice:libintell_voice_engine_proxy_1.1",
       "drivers_interface_intelligent_voice:libintell_voice_engine_proxy_1.2",
