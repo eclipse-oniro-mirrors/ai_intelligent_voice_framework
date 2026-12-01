@@ -221,6 +221,4 @@ ohos_unittest("intell_voice_service_mock_llt") {
     "jsoncpp:jsoncpp",
     "hdf_core:libhdi",
   ]
-
-  resource_config_file = "resource/ohos_test.xml"
 }
