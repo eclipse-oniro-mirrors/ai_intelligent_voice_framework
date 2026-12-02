@@ -47,6 +47,7 @@ ohos_source_set("trigger_source") {
     external_deps = [
       "ability_runtime:ability_manager",
       "audio_framework:audio_client",
+      "bounds_checking_function:libsec_shared",
       "c_utils:utils",
       "drivers_interface_intelligent_voice:libintell_voice_trigger_proxy_1.0",
       "drivers_interface_intelligent_voice:libintell_voice_trigger_proxy_1.1",

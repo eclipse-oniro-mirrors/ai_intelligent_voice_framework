@@ -214,6 +214,7 @@ ohos_unittest("intell_voice_service_mock_llt") {
   ]
 
   external_deps = [
+    "bounds_checking_function:libsec_shared",
     "c_utils:utils",
     "hilog:libhilog",
     "ipc:ipc_core",
@@ -221,6 +222,4 @@ ohos_unittest("intell_voice_service_mock_llt") {
     "jsoncpp:jsoncpp",
     "hdf_core:libhdi",
   ]
-
-  resource_config_file = "resource/ohos_test.xml"
 }
