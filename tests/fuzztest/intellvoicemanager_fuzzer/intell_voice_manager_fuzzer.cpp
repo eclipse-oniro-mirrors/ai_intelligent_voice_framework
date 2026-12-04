@@ -27,8 +27,6 @@ using namespace std;
 using namespace OHOS;
 using namespace OHOS::IntellVoiceFuzzTest;
 
-constexpr int THREAD_NUM = 12;
-
 /* Fuzzer entry point */
 extern "C" int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)
 {
@@ -37,6 +35,7 @@ extern "C" int LLVMFuzzerTestOneInput(const uint8_t *data, size_t size)
         return 0;
     }
 #ifndef FUZZ_EMULATOR
+    constexpr int THREAD_NUM = 12;
     /* Run your code on data */
     vector<thread> threads(THREAD_NUM);
     for (int i = 0; i < THREAD_NUM; i++) {
